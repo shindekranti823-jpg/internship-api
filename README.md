@@ -44,3 +44,4 @@ A Node.js + Express REST API with SQLite persistence, input validation, and pagi
 
 ### Delete Internship
 `DELETE /api/internships/1`
+LIVE DEMO LINK:  https://shindekranti823-jpg.github.io/internship-api/
